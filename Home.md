@@ -1,1 +1,1 @@
-Welcome to the image wiki! Security Test
+Welcome to the image wiki!
